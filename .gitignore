@@ -1,2 +1,8 @@
 data/*.csv
 .ipynb_checkpoints/
+.venv/
+
+data/*.parquet
+notebooks/modeles/
+notebooks/travail/
+__pycache__/
